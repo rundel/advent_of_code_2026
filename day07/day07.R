@@ -192,3 +192,4 @@ x_pred = Ainv %*% b_x |> round(1) |> c() |> set_names(ids)
 y_pred = Ainv %*% b_y |> round(1) |> c() |> set_names(ids)
 
 cat(x_pred["X"],",", y_pred["X"],"\n",sep="")
+
